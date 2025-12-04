@@ -1,0 +1,74 @@
+# ===========================
+# Node & TypeScript
+# ===========================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+pnpm-lock.yaml
+rush.json
+
+# Build outputs
+dist/
+build/
+out/
+tmp/
+temp/
+
+# TypeScript
+*.tsbuildinfo
+
+# ===========================
+# AWS CDK
+# ===========================
+
+cdk.out/
+cdk.context.json
+constructs/
+
+# CDK asset staging
+asset.*.zip
+asset.*.json
+
+# ===========================
+# Lambda TypeScript Bundling
+# ===========================
+
+lambda/node_modules/
+lambda/dist/
+lambda/build/
+lambda/*.js
+lambda/*.js.map
+
+# Esbuild cache
+.esbuild/
+
+# ===========================
+# System & IDE files
+# ===========================
+
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Visual Studio Code
+.vscode/
+.history/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Windows explorer
+desktop.ini
+
+# ===========================
+# Environment Variables
+# ===========================
+
+.env
+.env.*
